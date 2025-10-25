@@ -1,50 +1,68 @@
-# Welcome to your Expo app 👋
+# Pokelord
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Pokelord is a small, modern React Native app built with Expo and the Expo Router. It showcases a simple, fast UI for browsing Pokémon-style data and demonstrates an up-to-date Expo setup (Expo SDK ~54) with typed routes and common React Navigation patterns.
 
-## Get started
+## Highlights
 
-1. Install dependencies
+- Built with Expo (~54) and React 19
+- Uses `expo-router` and typed routes for a clean file-based navigation experience
+- Fast dev loop with `expo start` and easy device previews (Android / iOS / web)
+- Example screens in `app/` including `PokemonDetail.tsx` and a root layout
 
-   ```bash
-   npm install
-   ```
+## Screenshot
 
-2. Start the app
+Add screenshots to `assets/images/` and reference them here. Example:
 
-   ```bash
-   npx expo start
-   ```
+![App screenshot](./assets/images/poke1.jpg)
+![App screenshot](./assets/images/poke2.jpg)
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Quickstart
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Prerequisites
 
-## Get a fresh project
+- Node.js (recommended: active LTS — v18+)
+- npm or Yarn
+- (Optional) Expo CLI installed globally: `npm install -g expo-cli`
 
-When you're ready, run:
+Install dependencies
 
-```bash
-npm run reset-project
+```powershell
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Start the dev server (Metro / Expo)
 
-## Learn more
+```powershell
+npm run start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Run on a device or emulator
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Android: `npm run android` (will open Expo dev tools and attempt to run on an Android device/emulator)
+- iOS: `npm run ios` (macOS only; opens the iOS simulator)
+- Web: `npm run web`
 
-## Join the community
+Available scripts (from `package.json`)
 
-Join our community of developers creating universal apps.
+- `start` — starts Expo Dev Tools (`expo start`)
+- `android` — starts and opens Android (`expo start --android`)
+- `ios` — starts and opens iOS (`expo start --ios`)
+- `web` — starts web preview (`expo start --web`)
+- `lint` — run ESLint via `expo lint`
+- `reset-project` — custom project reset helper: `node ./scripts/reset-project.js`
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Project structure
+
+Key files and folders:
+
+- `app/` — app routes and screens (uses `expo-router` file-based routing)
+  - `_layout.tsx` — shared layout and navigation wrapper
+  - `index.tsx` — home / list screen
+  - `PokemonDetail.tsx` — detail screen for a selected Pokémon
+- `assets/` — images and icons (app icon, splash images)
+- `app.json` — Expo configuration (icons, splash, plugins)
+- `package.json` — scripts and dependencies
+
+
+
